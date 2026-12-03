@@ -1,4 +1,0 @@
-{
-  "webcredentials": { "apps": ["TEAMID.com.offsuit.peapoker"] },
-  "applinks": { "details": [{ "appIDs": ["TEAMID.com.offsuit.peapoker"], "components": [{ "/": "/join/*" }] }] }
-}
