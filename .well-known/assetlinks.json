@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.offsuit.peapoker",
+      "sha256_cert_fingerprints": [
+        "33:77:85:B9:E6:E7:BB:E3:3D:6D:F8:C2:4F:6A:35:FA:ED:0D:3E:6D:46:46:7E:35:E9:15:79:9F:B7:C3:E6:2C"
+      ]
+    }
+  }
+]
