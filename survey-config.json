@@ -1024,5 +1024,105 @@
         }
       }
     }
+  },
+  "testing": {
+    "en": {
+      "title": "The new PokerNow is here: PeaPoker",
+      "body": "Testing starts now. Every phone at the table is a seat: peek at your cards, push chips, play with friends in the same room. Android, 18+, play chips only.",
+      "buttons": [
+        {
+          "label": "1 · Join the testers group",
+          "url": "https://groups.google.com/g/peapoker-testers"
+        },
+        {
+          "label": "2 · Get PeaPoker on Google Play",
+          "url": "https://play.google.com/apps/testing/com.olabs.peapoker"
+        }
+      ]
+    },
+    "pt": {
+      "title": "O novo PokerNow chegou: PeaPoker",
+      "body": "Os testes começaram. Cada celular na mesa vira um lugar: espie suas cartas, empurre fichas e jogue com os amigos na mesma sala. Android, 18+, só fichas de brincadeira.",
+      "buttons": [
+        {
+          "label": "1 · Entrar no grupo de testadores",
+          "url": "https://groups.google.com/g/peapoker-testers"
+        },
+        {
+          "label": "2 · Baixar o PeaPoker no Google Play",
+          "url": "https://play.google.com/apps/testing/com.olabs.peapoker"
+        }
+      ]
+    },
+    "es": {
+      "title": "Llega el nuevo PokerNow: PeaPoker",
+      "body": "Las pruebas ya empezaron. Cada móvil en la mesa es un asiento: mira tus cartas, empuja tus fichas y juega con amigos en la misma sala. Android, +18, solo fichas de juego.",
+      "buttons": [
+        {
+          "label": "1 · Unirme al grupo de testers",
+          "url": "https://groups.google.com/g/peapoker-testers"
+        },
+        {
+          "label": "2 · Descargar PeaPoker en Google Play",
+          "url": "https://play.google.com/apps/testing/com.olabs.peapoker"
+        }
+      ]
+    },
+    "fr": {
+      "title": "Le nouveau PokerNow est là : PeaPoker",
+      "body": "Les tests commencent. Chaque téléphone autour de la table devient une place : soulevez vos cartes, poussez vos jetons, jouez entre amis dans la même pièce. Android, 18+, jetons fictifs uniquement.",
+      "buttons": [
+        {
+          "label": "1 · Rejoindre le groupe des testeurs",
+          "url": "https://groups.google.com/g/peapoker-testers"
+        },
+        {
+          "label": "2 · Obtenir PeaPoker sur Google Play",
+          "url": "https://play.google.com/apps/testing/com.olabs.peapoker"
+        }
+      ]
+    },
+    "ar": {
+      "title": "وصل PokerNow الجديد: PeaPoker",
+      "body": "بدأ الاختبار الآن. كل هاتف على الطاولة مقعد: ألقِ نظرة على أوراقك، وادفع رقائقك، والعب مع أصدقائك في الغرفة نفسها. أندرويد، +18، رقائق لعب فقط.",
+      "buttons": [
+        {
+          "label": "١ · انضم إلى مجموعة المختبرين",
+          "url": "https://groups.google.com/g/peapoker-testers"
+        },
+        {
+          "label": "٢ · نزّل PeaPoker من Google Play",
+          "url": "https://play.google.com/apps/testing/com.olabs.peapoker"
+        }
+      ]
+    },
+    "ru": {
+      "title": "Новый PokerNow уже здесь: PeaPoker",
+      "body": "Тестирование началось. Каждый телефон за столом становится местом: подсматривайте карты, двигайте фишки и играйте с друзьями в одной комнате. Android, 18+, только игровые фишки.",
+      "buttons": [
+        {
+          "label": "1 · Вступить в группу тестировщиков",
+          "url": "https://groups.google.com/g/peapoker-testers"
+        },
+        {
+          "label": "2 · Скачать PeaPoker в Google Play",
+          "url": "https://play.google.com/apps/testing/com.olabs.peapoker"
+        }
+      ]
+    },
+    "zh": {
+      "title": "全新 PokerNow 来了：PeaPoker",
+      "body": "测试现已开始。桌上的每部手机都是一个座位：偷看底牌、推出筹码，和朋友在同一个房间里玩。Android，18 岁以上，仅限游戏筹码。",
+      "buttons": [
+        {
+          "label": "1 · 加入测试者群组",
+          "url": "https://groups.google.com/g/peapoker-testers"
+        },
+        {
+          "label": "2 · 在 Google Play 获取 PeaPoker",
+          "url": "https://play.google.com/apps/testing/com.olabs.peapoker"
+        }
+      ]
+    }
   }
 }
